@@ -199,7 +199,7 @@ p.note { display: none; }
 
 <h2><span class="yellow">声はすれども姿は見えず、木の中で鳴く野鳥</span></h2>
 <div class="youtube-wrapper">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/BSGl6f2OmE?si=YDBbyFSUkFNL8sn4&autoplay=1&mute=1&loop=1&playlist=BSGl6f2OmE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/cBSGl6f2OmE?si=4jIGszVksbev0Aui&autoplay=1&mute=0&loop=1&playlist=cBSGl6f2OmE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
 <h2><span class="yellow">道の脇には、陽射しの中でシクンシのお花達が満開</span></h2>
